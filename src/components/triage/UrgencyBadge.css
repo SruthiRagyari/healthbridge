@@ -1,0 +1,22 @@
+/* UrgencyBadge — Clean severity label */
+
+.urgency-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: var(--radius-full);
+  border: 1px solid;
+}
+
+.ub-sm  { padding: 3px 10px; font-size: 0.7rem; }
+.ub-md  { padding: 5px 14px; font-size: 0.78rem; }
+.ub-lg  { padding: 8px 18px; font-size: 0.88rem; }
+
+.ub-safe      { color: var(--sev-1); background: rgba(16,185,129,0.1);  border-color: rgba(16,185,129,0.3); }
+.ub-mild      { color: var(--sev-2); background: rgba(132,204,22,0.1);  border-color: rgba(132,204,22,0.3); }
+.ub-urgent    { color: var(--sev-3); background: rgba(245,158,11,0.1);  border-color: rgba(245,158,11,0.3); }
+.ub-emergency { color: var(--sev-4); background: rgba(249,115,22,0.1);  border-color: rgba(249,115,22,0.3); }
+.ub-critical  { color: var(--sev-5); background: rgba(239,68,68,0.1);   border-color: rgba(239,68,68,0.3); animation: pulse 1.4s ease-in-out infinite; }

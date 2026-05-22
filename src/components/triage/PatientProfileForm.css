@@ -1,0 +1,72 @@
+/* ============================================
+   PatientProfileForm — Component Styles
+   ============================================ */
+
+.patient-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profile-section {}
+
+.profile-section-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.profile-optional-tag {
+  font-weight: 400;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.profile-options-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.profile-option-btn {
+  padding: 8px 16px;
+  background: var(--bg-glass);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-family: var(--font-body);
+}
+
+.profile-option-btn:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+  background: var(--teal-glow);
+}
+
+.profile-option-btn.active {
+  background: var(--teal-glow);
+  border-color: var(--teal);
+  color: var(--teal);
+  font-weight: 700;
+}
+
+.profile-modifier-note {
+  margin-top: 10px;
+  font-size: 0.82rem;
+  color: #ffb347;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.profile-modifier-note strong {
+  color: #ff8c00;
+}

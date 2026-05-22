@@ -1,0 +1,82 @@
+/* ============================================
+   CareTypeFilter — Filter Bar Styles
+   ============================================ */
+
+.care-type-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.filter-tab-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--bg-glass);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.filter-tab:hover {
+  color: var(--text-primary);
+  border-color: var(--border-glow);
+}
+
+.filter-tab.active {
+  background: color-mix(in srgb, var(--tab-color, var(--teal)) 15%, transparent);
+  border-color: color-mix(in srgb, var(--tab-color, var(--teal)) 60%, transparent);
+  color: var(--tab-color, var(--teal));
+  font-weight: 700;
+}
+
+.filter-tab-icon { font-size: 1rem; }
+.filter-tab-label {}
+
+/* Sort Row */
+.sort-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sort-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.sort-btns {
+  display: flex;
+  gap: 6px;
+}
+
+.sort-btn {
+  padding: 6px 14px;
+  background: var(--bg-glass);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: all var(--transition-fast);
+}
+
+.sort-btn:hover { color: var(--text-primary); border-color: var(--border-glow); }
+.sort-btn.active { background: var(--teal-glow); border-color: var(--teal); color: var(--teal); font-weight: 700; }

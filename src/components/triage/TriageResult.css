@@ -1,0 +1,316 @@
+/* ============================================
+   TriageResult — Results Panel Styles
+   ============================================ */
+
+.triage-result {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: fade-in-up 0.6s ease forwards;
+}
+
+/* Critical Mode — Red ambient glow */
+.critical-mode {
+  --ambient: rgba(255, 59, 59, 0.06);
+}
+
+.critical-mode::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at 50% 30%, rgba(255,59,59,0.06), transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Critical Alert Banner */
+.critical-alert-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: rgba(255, 59, 59, 0.15);
+  border: 1.5px solid rgba(255, 59, 59, 0.4);
+  border-radius: var(--radius-lg);
+  animation: glow-pulse 1.5s ease-in-out infinite;
+}
+
+.alert-icon { font-size: 1.6rem; flex-shrink: 0; }
+
+.critical-alert-banner strong {
+  display: block;
+  color: #ff6b6b;
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.critical-alert-banner p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.emergency-call-btn {
+  margin-left: auto;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+/* Main Grid */
+.result-main-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+}
+
+.result-gauge-section {
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.result-section-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.result-assessed-time {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* Info Section */
+.result-info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Care Card */
+.result-care-card {
+  padding: 18px 20px;
+}
+
+.care-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.care-card-icon { font-size: 1.6rem; }
+
+.care-card-title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 2px;
+}
+
+.care-card-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.care-timeframe {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding: 8px 14px;
+  background: var(--bg-glass);
+  border-radius: var(--radius-md);
+  width: fit-content;
+}
+
+/* Description */
+.result-description { padding: 16px 20px; }
+
+.result-desc-text {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+/* Actions Card */
+.result-actions-card { padding: 20px; }
+
+.actions-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+
+.actions-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.action-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.action-number {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  background: var(--teal-glow);
+  border: 1px solid rgba(0,212,255,0.25);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--teal);
+}
+
+/* Warnings Card */
+.result-warnings-card { padding: 18px 20px; border-color: rgba(255,140,0,0.2); }
+
+.warnings-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffb347;
+  margin-bottom: 12px;
+}
+
+.warnings-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.warning-item {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  padding-left: 12px;
+  border-left: 2px solid rgba(255,140,0,0.4);
+}
+
+/* Symptom Summary */
+.result-symptoms-summary { padding: 20px; }
+
+.summary-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.summary-symptom-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.summary-chip {
+  padding: 5px 12px;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.summary-chip.urgent {
+  border-color: rgba(255,140,0,0.3);
+  color: #ffb347;
+  background: rgba(255,140,0,0.08);
+}
+
+/* Emergency Numbers */
+.emergency-numbers-card { padding: 20px; border-color: rgba(255,59,59,0.3); }
+
+.emergency-numbers-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ff6b6b;
+  margin-bottom: 14px;
+}
+
+.emergency-numbers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.emergency-number-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+  background: rgba(255,59,59,0.08);
+  border: 1px solid rgba(255,59,59,0.2);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.emergency-number-chip:hover {
+  background: rgba(255,59,59,0.15);
+  transform: scale(1.03);
+}
+
+.en-country {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.en-number {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #ff6b6b;
+  font-family: var(--font-heading);
+}
+
+/* Buttons */
+.result-action-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Disclaimer */
+.result-disclaimer {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 12px;
+  background: var(--bg-glass);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .result-main-grid { grid-template-columns: 1fr; }
+  .result-gauge-section { padding: 20px; }
+  .emergency-numbers-grid { grid-template-columns: repeat(2, 1fr); }
+}

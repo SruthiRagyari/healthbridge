@@ -1,0 +1,46 @@
+/* ============================================
+   SymptomTag — Chip Component Styles
+   ============================================ */
+
+.symptom-tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px 6px 12px;
+  background: var(--chip-bg, rgba(0,212,255,0.08));
+  border: 1px solid color-mix(in srgb, var(--chip-color, #00d4ff) 40%, transparent);
+  border-radius: var(--radius-full);
+  transition: all var(--transition-fast);
+  animation: scale-in 0.2s ease;
+}
+
+.chip-urgent-indicator {
+  font-size: 0.75rem;
+  color: #ff8c00;
+}
+
+.chip-name {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--chip-color, var(--teal));
+}
+
+.chip-remove-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  padding: 2px 4px;
+  border-radius: var(--radius-full);
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.chip-remove-btn:hover {
+  color: #ff6b6b;
+  background: rgba(255,107,107,0.12);
+}

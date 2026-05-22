@@ -1,0 +1,138 @@
+/* AboutPage */
+
+.about-page { padding-bottom: 80px; }
+
+.about-header {
+  padding: 40px 0 40px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 40px;
+  max-width: 680px;
+}
+
+.about-header .label { margin-bottom: 16px; display: inline-flex; }
+
+.about-h1   { margin-bottom: 16px; }
+
+.about-lead { font-size: 1.05rem; line-height: 1.75; }
+
+/* Mission card */
+.mission-card {
+  position: relative;
+  margin-bottom: 64px;
+}
+
+.mission-quote {
+  font-size: 5rem;
+  color: var(--blue);
+  opacity: 0.2;
+  font-family: Georgia, serif;
+  line-height: 0.6;
+  position: absolute;
+  top: 24px;
+  left: 28px;
+}
+
+blockquote {
+  font-size: 1.15rem;
+  line-height: 1.85;
+  color: var(--text-secondary);
+  font-style: italic;
+  max-width: 700px;
+}
+
+.mission-sig { display: flex; align-items: center; gap: 14px; margin-top: 24px; }
+
+.mission-sig-line { width: 36px; height: 2px; background: var(--blue); border-radius: 2px; }
+
+.mission-sig span { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+
+/* Sections */
+.about-section { margin-bottom: 64px; }
+
+/* SDG Table */
+.sdg-table { display: flex; flex-direction: column; gap: 0; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border); }
+
+.sdg-table-head {
+  display: grid;
+  grid-template-columns: 80px 1fr 1.6fr;
+  gap: 16px;
+  padding: 10px 20px;
+  background: var(--bg-raised);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+}
+
+.sdg-table-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 1.6fr;
+  gap: 16px;
+  padding: 16px 20px;
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-subtle);
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+  align-items: start;
+}
+
+.sdg-table-row:last-child { border-bottom: none; }
+
+.sdg-id {}
+
+.sdg-title-col { font-size: 0.88rem; font-weight: 600; color: var(--text-primary); }
+
+.sdg-aligned   { font-size: 0.83rem; color: var(--text-secondary); line-height: 1.6; }
+
+/* Architecture */
+.arch-card { overflow-x: auto; }
+
+.arch-tree {
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  white-space: pre;
+  margin: 0;
+}
+
+/* Tech stack */
+.stack-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.stack-card {}
+.stack-name { font-size: 0.92rem; font-weight: 700; color: var(--text-primary); margin-bottom: 4px; }
+.stack-role { font-size: 0.8rem; color: var(--text-muted); }
+
+/* Privacy */
+.privacy-card {}
+
+.privacy-card h2 { margin-bottom: 14px; color: var(--text-primary); font-size: 1.2rem; }
+.privacy-card p  { font-size: 0.95rem; line-height: 1.75; }
+.privacy-card strong { color: var(--text-primary); }
+
+/* CTA */
+.about-cta {
+  text-align: center;
+}
+
+.about-cta h2 { margin-bottom: 10px; }
+.about-cta p  { margin-bottom: 24px; }
+
+.about-cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+/* Responsive */
+@media (max-width: 700px) {
+  .sdg-table-head { grid-template-columns: 60px 1fr; }
+  .sdg-table-head span:last-child { display: none; }
+  .sdg-table-row  { grid-template-columns: 60px 1fr; }
+  .sdg-aligned    { display: none; }
+  .stack-grid     { grid-template-columns: 1fr 1fr; }
+}

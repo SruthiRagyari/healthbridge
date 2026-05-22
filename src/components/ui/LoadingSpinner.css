@@ -1,0 +1,39 @@
+/* LoadingSpinner — Minimal clean loader */
+
+.ls-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.ls-ring { width: 56px; height: 56px; }
+
+.ls-svg { width: 100%; height: 100%; animation: spinRing 1s linear infinite; }
+
+.ls-track { stroke: var(--border); }
+.ls-arc   {
+  stroke: var(--blue);
+  stroke-linecap: round;
+  stroke-dasharray: 80;
+  stroke-dashoffset: 60;
+}
+
+.ls-text { display: flex; flex-direction: column; gap: 14px; align-items: center; }
+
+.ls-message { font-size: 1rem; font-weight: 600; color: var(--text-primary); }
+
+.ls-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  min-width: 260px;
+}
+
+.ls-step { font-size: 0.83rem; color: var(--text-muted); }
